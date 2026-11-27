@@ -1,0 +1,6 @@
+apiVersion: v2
+name: ox-grid
+description: Lightweight in-memory OX Grid monolith
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
