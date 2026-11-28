@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: sriganesh027/ox-grid-game
-  tag: "latest"
+  tag: "be0ab7c"
   pullPolicy: Always
 
 service:
